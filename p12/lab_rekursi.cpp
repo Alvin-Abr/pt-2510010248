@@ -112,6 +112,7 @@ int jumlahDeret(int n) {
 }
 
 // TODO 1: basis^0 = 1 (base case); basis^n = basis * basis^(n-1) (recursive case).
+
 int pangkat(int basis, int n) {
     if (n == 0) {
         return 1;
@@ -121,6 +122,7 @@ int pangkat(int basis, int n) {
 
 // TODO 2: kiri >= kanan berarti kosong atau satu huruf: palindrom. Kalau s[kiri] != s[kanan]:
 // bukan. Selain itu, jawabannya sama dengan palindrom bagian tengah (kiri + 1, kanan - 1).
+
 bool palindrom(string s, int kiri, int kanan) {
     if (kiri >= kanan) {
         return true;
@@ -134,6 +136,7 @@ bool palindrom(string s, int kiri, int kanan) {
 // TODO 3: n == 0 tidak melakukan apa-apa. Selain itu: pindahkan n-1 cakram dari 'dari' ke
 // 'bantu' (memakai 'ke' sebagai bantu), tambah langkah dan cetak "Langkah k: pindahkan cakram n
 // dari X ke Y", lalu pindahkan n-1 cakram dari 'bantu' ke 'ke' (memakai 'dari' sebagai bantu).
+
 void hanoi(int n, char dari, char ke, char bantu, int& langkah) {
     if (n == 0) {
         return;
@@ -150,6 +153,7 @@ void hanoi(int n, char dari, char ke, char bantu, int& langkah) {
 
 // TODO 4: kiri > kanan berarti rentang kosong: kembalikan -1. Hitung tengah = (kiri + kanan) / 2.
 // Sama: kembalikan tengah. Lebih kecil: cari di kiri..tengah-1. Lebih besar: tengah+1..kanan.
+
 int cariBiner(const int a[], int kiri, int kanan, int dicari) {
     if (kiri > kanan) {
         return -1;
